@@ -7,13 +7,8 @@ If you need help with a Xerox printer, copier, multifunction device, software, s
 .. image:: https://img.shields.io/badge/Support%20Now-blue?style=for-the-badge&logo=sign-in-alt&logoColor=white
    :width: 200px
    :align: center
-   :target: https://getchatsupport.live/
+   :target: https://arsresolution.com/
    :alt: Support Now Button
-
-
-
-
-
 
 
 This guide explains how to contact Xerox customer service, what information you should have ready, and how to find the appropriate support channel.
